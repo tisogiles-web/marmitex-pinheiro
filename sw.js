@@ -6,7 +6,7 @@
 
    Ao publicar uma versão nova do site, troque o número do CACHE
    abaixo. É isso que faz o celular do cliente baixar a versão nova. */
-const CACHE = "pinheiro-v3";
+const CACHE = "pinheiro-v4";
 
 const ESSENCIAIS = [
   "./",
