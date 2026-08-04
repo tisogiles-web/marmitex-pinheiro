@@ -1,0 +1,123 @@
+{
+  "loja": {
+    "nome": "Restaurante Pinheiro",
+    "tagline": "Marmitex feito na hora · Cristais-MG",
+    "endereco": "Av. José Luiz da Costa Maia, 372A — Centro, Cristais-MG",
+    "whatsapp": "5535991561996",
+    "telefones": [
+      "(35) 99156-1996",
+      "(35) 99161-4341"
+    ],
+    "chavePix": "(35) 99156-1996",
+    "pixTipo": "telefone",
+    "pixNome": "Restaurante Pinheiro",
+    "pixCidade": "Cristais",
+    "taxaEntrega": 5,
+    "tempoEntrega": "40 a 60 min",
+    "tempoRetirada": "cerca de 20 min",
+    "avisoAtivo": false,
+    "avisoTexto": "Hoje não estamos atendendo. Volte amanhã a partir das 10h."
+  },
+  "textos": {
+    "eyebrow": "Cardápio deste domingo",
+    "titulo": "Monte sua\nmarmita",
+    "subtitulo": "Escolha os acompanhamentos, as saladas e peça sem sair do sofá. A gente prepara e leva quentinha até você.",
+    "destaqueRotulo": "Destaque do dia",
+    "destaqueNome": "Frango caipira",
+    "destaqueDescricao": "No caldo, com açafrão da terra e cheiro-verde. Adicione na hora de montar."
+  },
+  "tamanhos": [
+    {
+      "id": "M",
+      "rotulo": "Marmita M",
+      "preco": 20,
+      "maxOpcoes": 6,
+      "maxSaladas": 3
+    },
+    {
+      "id": "G",
+      "rotulo": "Marmita G",
+      "preco": 25,
+      "maxOpcoes": 9,
+      "maxSaladas": 5
+    }
+  ],
+  "opcoes": [
+    "Arroz branco",
+    "Arroz com legumes",
+    "Feijão em caldo",
+    "Tropeiro",
+    "Carne de panela",
+    "Costelinha de porco",
+    "Linguiça frita",
+    "Jiló refogado",
+    "Abobrinha batida",
+    "Raviolli de carne",
+    "Espaguete ao alho e óleo",
+    "Batata doce frita",
+    "Fritas palito"
+  ],
+  "saladas": [
+    "Alface crespa",
+    "Tomate em rodelas",
+    "Cenoura ralada",
+    "Beterraba em cubos",
+    "Couve-flor",
+    "Maionese de legumes",
+    "Marinada de cebola roxa"
+  ],
+  "extras": [
+    {
+      "nome": "Frango caipira",
+      "preco": 6
+    },
+    {
+      "nome": "Porção extra de carne de panela",
+      "preco": 8
+    },
+    {
+      "nome": "Ovo frito",
+      "preco": 3
+    }
+  ],
+  "bebidas": [
+    {
+      "nome": "Refrigerante lata 350ml",
+      "preco": 6,
+      "sabores": [
+        "Coca-Cola",
+        "Guaraná",
+        "Fanta Laranja",
+        "Fanta Uva",
+        "Sprite"
+      ]
+    },
+    {
+      "nome": "Refrigerante 2L",
+      "preco": 12,
+      "sabores": [
+        "Coca-Cola",
+        "Guaraná",
+        "Fanta Laranja",
+        "Sprite"
+      ]
+    },
+    {
+      "nome": "Suco natural 500ml",
+      "preco": 8,
+      "sabores": [
+        "Laranja",
+        "Maracujá",
+        "Abacaxi com hortelã"
+      ]
+    },
+    {
+      "nome": "Água mineral 500ml",
+      "preco": 3,
+      "sabores": [
+        "Sem gás",
+        "Com gás"
+      ]
+    }
+  ]
+}

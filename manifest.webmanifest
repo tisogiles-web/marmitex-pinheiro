@@ -1,0 +1,19 @@
+{
+  "name": "Restaurante Pinheiro — Marmitex",
+  "short_name": "Pinheiro",
+  "description": "Monte sua marmita com os acompanhamentos e saladas do dia e receba quentinha em Cristais-MG.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F6F1CE",
+  "theme_color": "#F6F1CE",
+  "categories": ["food", "shopping"],
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-mascara.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
