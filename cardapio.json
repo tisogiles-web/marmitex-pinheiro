@@ -43,6 +43,7 @@
     }
   ],
   "opcoes": [
+    "Teste - Novo Item",
     "Arroz branco",
     "Arroz com legumes",
     "Feijão em caldo",
@@ -55,8 +56,7 @@
     "Raviolli de carne",
     "Espaguete ao alho e óleo",
     "Batata doce frita",
-    "Fritas palito",
-    "Teste - Novo Item"
+    "Fritas palito"
   ],
   "saladas": [
     "Alface crespa",
